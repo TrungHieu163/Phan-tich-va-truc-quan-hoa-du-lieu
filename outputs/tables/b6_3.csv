@@ -1,11 +1,11 @@
 ﻿Tên phim,Thể loại,Bậc (Degree),PageRank,Betweenness (xấp xỉ),Cộng đồng Louvain
-Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War,97,0.05139,0.28806,5
-Raiders of the Lost Ark (1981),Action|Adventure,78,0.04194,0.13682,0
-Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi,80,0.04184,0.13055,0
-American Beauty (1999),Comedy|Drama,31,0.03298,0.23039,1
-Fargo (1996),Crime|Drama|Thriller,37,0.02631,0.1562,3
-"Matrix, The (1999)",Action|Sci-Fi|Thriller,43,0.02303,0.05479,2
-"Godfather, The (1972)",Action|Crime|Drama,29,0.02046,0.05469,0
-"Silence of the Lambs, The (1991)",Drama|Thriller,35,0.02014,0.07757,3
-Saving Private Ryan (1998),Action|Drama|War,36,0.0184,0.06259,2
-Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller,32,0.0173,0.0373,2
+Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War,46,0.05407,0.27643,4
+Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi,46,0.05201,0.23586,4
+Raiders of the Lost Ark (1981),Action|Adventure,28,0.0351,0.08946,4
+"Matrix, The (1999)",Action|Sci-Fi|Thriller,24,0.03042,0.08492,1
+American Beauty (1999),Comedy|Drama,18,0.02883,0.1562,0
+"Fugitive, The (1993)",Action|Thriller,14,0.02282,0.24207,5
+"Terminator, The (1984)",Action|Sci-Fi|Thriller,17,0.0223,0.00557,1
+"Godfather, The (1972)",Action|Crime|Drama,11,0.02097,0.18586,3
+Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller,15,0.01892,0.03382,1
+Die Hard (1988),Action|Thriller,13,0.01816,0.03815,1

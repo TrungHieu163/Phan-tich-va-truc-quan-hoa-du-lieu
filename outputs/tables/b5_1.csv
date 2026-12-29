@@ -1,3 +1,3 @@
 ﻿Tập dữ liệu,Số mẫu,Tỉ lệ lớp thích (%),Mốc thời gian,Ghi chú
-Huấn luyện (Train — 80% cũ nhất),800167,57.87,2000-04-25 → 2000-12-02,"Dùng để fit thống kê, chuẩn hóa và chọn siêu tham số (CV)"
+Huấn luyện (Train — 80% cũ nhất),800167,57.87,2000-04-25 → 2000-12-02,Đặc trưng quá khứ nghiêm ngặt (Timestamp_j < Timestamp_i); CV fit riêng từng fold
 Kiểm tra (Test — 20% mới nhất),200042,56.12,2000-12-02 → 2003-02-28,"User mới: 95,502 dòng; Phim mới: 115 dòng (điền global mean từ train)"

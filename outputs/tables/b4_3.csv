@@ -1,5 +1,5 @@
 ﻿Bước lọc,Số luật còn lại
 "1. Khởi tạo (min_sup ≥ 0.08, min_conf ≥ 0.60)",10445
-2. Lọc Lift ≥ 1.50,9980
-3. Lọc thêm Kulczynski ≥ 0.40,9980
-4. Luật 1 phim → 1 phim (dùng cho gợi ý trực tiếp & đồ thị),731
+2. Lọc Lift ≥ 1.20,10445
+3. Lọc thêm Kulczynski ≥ 0.50,4520
+4. Luật 1 phim → 1 phim (dùng cho gợi ý trực tiếp & đồ thị),319

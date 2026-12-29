@@ -15,7 +15,13 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from src.config import PROCESSED_DIR, SUMMARY_PATH, TABLES_DIR
+from src.config import (
+    MIN_KULC_STRONG,
+    MIN_LIFT_STRONG,
+    PROCESSED_DIR,
+    SUMMARY_PATH,
+    TABLES_DIR,
+)
 from src.io_utils import AGE_ORDER, ALL_GENRES
 
 st.set_page_config(
@@ -165,14 +171,17 @@ def main() -> None:
         sel_ages = st.multiselect("Nhóm tuổi", AGE_ORDER, default=AGE_ORDER)
         sel_gender = st.radio("Giới tính", ["Tất cả", "Nam (M)", "Nữ (F)"], horizontal=True)
         sel_genre = st.selectbox("Thể loại phim (lọc luật)", ["Tất cả"] + ALL_GENRES)
-        min_lift = st.slider("Ngưỡng Lift tối thiểu", 1.0, 5.0, 1.5, 0.1)
+        min_lift = st.slider("Ngưỡng Lift tối thiểu", 1.0, 5.0, float(MIN_LIFT_STRONG), 0.1)
+        min_kulc = st.slider("Ngưỡng Kulczynski tối thiểu", 0.1, 0.95, float(MIN_KULC_STRONG), 0.05)
         min_conf = st.slider("Ngưỡng Confidence tối thiểu", 0.3, 0.95, 0.60, 0.05)
 
     # Lọc bảng luật
     filtered_rules = rules_df.copy()
     if not filtered_rules.empty:
         filtered_rules = filtered_rules[
-            (filtered_rules["lift"] >= min_lift) & (filtered_rules["confidence"] >= min_conf)
+            (filtered_rules["lift"] >= min_lift)
+            & (filtered_rules["kulczynski_calc"] >= min_kulc)
+            & (filtered_rules["confidence"] >= min_conf)
         ]
         if sel_genre != "Tất cả" and "genres_combined" in filtered_rules.columns:
             filtered_rules = filtered_rules[

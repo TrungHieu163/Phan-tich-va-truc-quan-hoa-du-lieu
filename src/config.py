@@ -25,8 +25,8 @@ LIKE_THRESHOLD: int = 4  # Rating >= 4 được xem là "thích"
 MIN_MOVIE_LIKES: int = 200  # Lọc phim có ít nhất N lượt thích để giảm nhiễu đuôi dài
 DEFAULT_MIN_SUP: float = 0.08
 DEFAULT_MIN_CONF: float = 0.60
-MIN_LIFT_STRONG: float = 1.50
-MIN_KULC_STRONG: float = 0.40
+MIN_LIFT_STRONG: float = 1.20
+MIN_KULC_STRONG: float = 0.50
 
 # Phân lớp (Notebook 04)
 TRAIN_TIME_RATIO: float = 0.80  # 80% đánh giá cũ nhất làm train, 20% mới nhất làm test
