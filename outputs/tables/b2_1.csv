@@ -1,0 +1,4 @@
+﻿Tệp,Số dòng,Số cột,Kích thước (MB),Khóa chính / định danh
+ratings.dat,1000209,4,23.45,"(UserID, MovieID)"
+users.dat,6040,5,0.13,UserID
+movies.dat,3883,3,0.16,MovieID

@@ -1,0 +1,3 @@
+﻿Cách định nghĩa 'thích',Số lượt thích,Tỉ lệ thích (%),Số giao dịch (user),Độ dài giao dịch TB (phim),"Số tập phổ biến (min_sup=0.15, max_len=3)"
+Cách A: Rating >= 4 (được chọn),575281,57.52,6037,73.71,430
+Cách B: Rating > TB của chính user,543158,54.3,6038,68.04,287

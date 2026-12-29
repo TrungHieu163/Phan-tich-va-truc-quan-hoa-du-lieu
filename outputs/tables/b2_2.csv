@@ -1,0 +1,11 @@
+﻿Bảng,Thuộc tính,Kiểu dữ liệu,Thang đo
+ratings,UserID,int64,Định danh (Nominal)
+ratings,MovieID,int64,Định danh (Nominal)
+ratings,Rating,int64,"Thứ bậc (Ordinal, 1–5)"
+ratings,Timestamp,int64,"Khoảng (Interval, giây Unix)"
+users,Gender,str,Định danh nhị phân (Nominal)
+users,Age,int64,Thứ bậc theo nhóm mã (Ordinal)
+users,Occupation,int64,Định danh mã 0–20 (Nominal)
+users,Zip,str,Định danh (Nominal)
+movies,Title,str,Văn bản (kèm năm phát hành)
+movies,Genres,str,Định danh đa trị (ngăn cách '|')

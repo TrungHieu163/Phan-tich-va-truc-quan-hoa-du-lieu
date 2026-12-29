@@ -1,0 +1,11 @@
+﻿Hạng mục kiểm tra,Số lượng phát hiện,Tỉ lệ (%)
+Giá trị thiếu (ratings / users / movies),0 / 0 / 0,0.00%
+Dòng trùng hoàn toàn trong ratings,0,0.0000%
+"Trùng cặp khóa (UserID, MovieID) trong ratings",0,0.0000%
+Trùng khóa chính UserID / MovieID,0 / 0,0.00%
+"Rating nằm ngoài tập {1, 2, 3, 4, 5}",0,0.0000%
+Khóa ngoại không khớp (UserID / MovieID),0 / 0,0.00%
+Phim trong movies.dat chưa có đánh giá nào,177,4.56%
+Genres rỗng hoặc chứa thể loại không hợp lệ,0,0.0000%
+Title không tách được năm phát hành (YYYY),0,0.0000%
+Timestamp nằm ngoài giai đoạn 2000–2003,0,0.0000%

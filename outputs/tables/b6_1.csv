@@ -1,0 +1,3 @@
+﻿Thuật toán,Silhouette,Davies-Bouldin,ARI (so với thuật toán kia)
+KMeans (k=5),0.1013,2.3595,0.2619
+Agglomerative Ward (k=5),0.0427,2.9779,0.2619

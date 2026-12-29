@@ -1,0 +1,7 @@
+﻿Hạng mục,Trước xử lý (Bảng 2.3),Sau xử lý
+Tổng số bản ghi đánh giá,"1,000,209","1,000,209"
+Giá trị thiếu trên bảng sạch,0,0
+Số phim trong danh mục phân tích,"3,883 (177 chưa đánh giá)","3,706 (0 chưa đánh giá)"
+Cột năm phát hành & thập niên,Chưa tách,Đầy đủ (0 thiếu)
+Biểu diễn thể loại phim,Chuỗi '|',18 cột multi-hot
+Bảo toàn dòng khi nối 3 bảng,Chưa nối,"100% (1,000,209 dòng)"

@@ -1,0 +1,4 @@
+﻿Top-N,Hit-Rate@N Luật kết hợp (train→test),Hit-Rate@N Phổ biến nhất (cơ sở)
+5,0.5509,0.5312
+10,0.6438,0.6518
+20,0.7339,0.7321

@@ -1,0 +1,8 @@
+# Nhật ký sử dụng công cụ AI (Nguồn cho Phụ lục C — Báo cáo PT10)
+
+| Ngày | Công cụ/agent | Mục đích | File/phần bị ảnh hưởng | Ghi chú (sinh viên đã xem/sửa) |
+|---|---|---|---|---|
+| 2026-12-08 | Antigravity (Gemini) | Khởi tạo cấu trúc repo, script tải MovieLens 1M, các module tiện ích (`config`, `io_utils`, `features`, `metrics_rules`, `plotting`), 6 notebook phân tích, bộ kiểm thử và dashboard Streamlit | `data/download_ml1m.py`, `src/*`, `tests/*`, `notebooks/01..06_*.ipynb`, `app.py`, `README.md`, `requirements.txt` | Đã chạy kiểm chứng tái lập trên dữ liệu thật (`SEED=42`) |
+| 2026-12-08 | Antigravity (Gemini) | Cài đặt hoàn chỉnh thuật toán Apriori và k-NN tự cài theo yêu cầu trực tiếp của người dùng; chạy đối chiếu kiểm thử `pytest` và chạy lại Notebook 03, 04, 06 | `src/apriori_scratch.py`, `src/knn_scratch.py`, `outputs/tables/b4_2.csv`, `outputs/tables/b5_2.csv` | Khớp 100% `mlxtend` và `KNeighborsClassifier` (8/8 test xanh) |
+| 2026-12-08 | Antigravity (Gemini) | Hoàn thiện cột diễn giải nghiệp vụ, đặt tên chân dung cụm, kết luận Q1–Q3 và tổng hợp nhận xét/khuyến nghị theo yêu cầu của người dùng | `outputs/tables/b4_4.csv`, `outputs/tables/b6_2.csv`, `outputs/tables/b7_1.csv`, `results/interpretations_and_recommendations.md` | Cần sinh viên đọc kỹ trước khi đưa vào báo cáo và chuẩn bị vấn đáp |
+| 2026-12-08 | Antigravity (Gemini) | Điền toàn bộ số liệu thực tế, nhận xét, mã Phụ lục B, bảng phân công đề xuất và chèn 13 biểu đồ PNG vào file báo cáo Word | `BaoCao_PT10_MovieLens.docx` | Sinh viên tự điền tên giảng viên, chèn ảnh chụp Dashboard (Hình 7.1) và nhấn Update Field cho Mục lục trong Word |

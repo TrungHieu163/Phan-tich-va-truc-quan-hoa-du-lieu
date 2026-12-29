@@ -1,0 +1,6 @@
+﻿Vấn đề phát hiện,Cách xử lý,Lý do,Trước xử lý,Sau xử lý
+Phim trong movies.dat chưa từng được đánh giá,Tách riêng danh mục phim có đánh giá (movies_active) cho các bước khai phá,Phim không có tương tác không tạo luật kết hợp và không có mẫu học cho phân lớp,"3,883 phim","3,706 phim (bỏ 177 phim)"
+Năm phát hành nằm lẫn trong chuỗi Title dạng '(YYYY)',Tách thành cột số ReleaseYear bằng regex và rời rạc hóa thành Decade,Phục vụ phân tích theo thời đại phim và làm đặc trưng cho phân lớp,0 cột năm phát hành,"3,706/3,706 phim có ReleaseYear"
+Genres ở dạng chuỗi đa trị ngăn cách bởi '|',Mã hóa multi-hot thành 18 cột nhị phân (0/1),Tạo ma trận số để xây dựng hồ sơ thể loại người dùng và đặc trưng phân lớp,1 cột chuỗi Genres,18 cột nhị phân thể loại
+Age và Occupation là mã số rời rạc,Ánh xạ sang nhãn nhóm tuổi (AgeGroup) và nghề nghiệp tiếng Việt (OccupationLabel),Tránh hiểu nhầm là biến số liên tục và tăng tính dễ đọc trên biểu đồ/dashboard,"Mã số nguyên (Age, Occupation)","7 nhóm tuổi, 21 nhãn nghề nghiệp"
+Thiên lệch chấm điểm giữa các người dùng (người dễ tính vs khó tính),Tạo RatingCentered và RatingZScore cho bước khám phá & SVD (không dùng cho test phân lớp),Giảm nhiễu thang điểm cá nhân khi phân tích tương đồng/SVD,Rating thô 1–5,RatingCentered TB = -0.0000

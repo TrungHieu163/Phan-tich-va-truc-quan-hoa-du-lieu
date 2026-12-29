@@ -1,0 +1,23 @@
+# Môi trường ảo Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dữ liệu gốc MovieLens 1M (giấy phép GroupLens không cho phân phối lại)
+data/raw/
+
+# Jupyter & kiểm thử
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+data/processed/
+*.docx

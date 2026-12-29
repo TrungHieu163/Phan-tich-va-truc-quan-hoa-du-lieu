@@ -1,0 +1,5 @@
+﻿min_sup,Số tập phổ biến (tự cài),Số tập phổ biến (mlxtend),Đối chiếu tập & support,Thời gian Apriori tự cài (s),Thời gian mlxtend.apriori (s),Thời gian mlxtend.fpgrowth (s)
+0.2,108,108,Khớp 100%,0.096,0.028,0.622
+0.15,430,430,Khớp 100%,0.118,0.063,1.107
+0.12,1312,1312,Khớp 100%,0.190,0.161,2.599
+0.1,3202,3202,Khớp 100%,0.349,0.349,5.417
